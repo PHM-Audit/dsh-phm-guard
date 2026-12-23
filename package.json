@@ -1,0 +1,15 @@
+{
+  "name": "dsh-phm-guard",
+  "version": "0.1.0",
+  "description": "Deterministic action-boundary guard for DeepSeek Harness: veto destructive commands, sensitive-path writes and physically-inconsistent arguments before dispatch — no LLM, no network, verdicts reproducible",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js", "./rules": "./src/rules.js", "./package.json": "./package.json" },
+  "files": ["src", "cordis.patch.yml"],
+  "engines": { "node": ">=22.15.0" },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "guard", "physics", "validation", "safety", "deterministic"],
+  "repository": { "type": "git", "url": "git+https://github.com/PHM-Audit/dsh-phm-guard.git" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
