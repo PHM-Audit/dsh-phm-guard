@@ -1,5 +1,5 @@
 {
-  "name": "dsh-phm-guard",
+  "name": "@phm-audit/dsh-phm-guard",
   "version": "0.1.0",
   "description": "Deterministic action-boundary guard for DeepSeek Harness: veto destructive commands, sensitive-path writes and physically-inconsistent arguments before dispatch — no LLM, no network, verdicts reproducible",
   "license": "MIT",

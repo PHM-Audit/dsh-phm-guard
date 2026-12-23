@@ -23,13 +23,13 @@ Each family has a **clean-PASS and an injection-VETO test**; the suite also asse
 
 ## Install
 
-As a dsh plugin (dsh loads plugins listed in the bundle patch):
+As a dsh plugin, from npm (published under the `@phm-audit` scope):
 
 ```
-npm i dsh-phm-guard
+dsh plugin --profile web add @phm-audit/dsh-phm-guard
 ```
 
-or from this repository directly. The plugin self-registers on load — no configuration required.
+(or `npm i @phm-audit/dsh-phm-guard`, or from this repository directly). The plugin self-registers on load — no configuration required.
 
 ## Scope and honest limits
 
